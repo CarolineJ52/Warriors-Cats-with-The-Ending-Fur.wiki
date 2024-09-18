@@ -1,4 +1,7 @@
-# Warriors Who Have Blue Eyes
+
+![Unknown](https://github.com/user-attachments/assets/de410c70-46d4-45b2-945f-c3a684b67f15)
+(Bluestar's official artwork)
+
 Ashfur-a muscular pale gray tom with darker gray flecks, short and thick fur, and a torn ear. Ashfur is a ThunderClan warrior who became the villian to Brambleclaw's and Squirrelstar's relationship. He aided in the destruction of Firestar when he helped Hawkfrost to trap him. His villianry continues when he threatens Squirrelflight at the time and her kits, standing in the way of their exit. He is also the imposter from The Broken Code. He was murdered by Hollyleaf, one of the kits he threatened to destroy.
 
 Bluefur(star)-a pale blue-gray she-cat. Bluestar was the leader of ThunderClan at the beginning of the series starting at Into The Wild. She was a proud and committed leader of ThunderClan. She raised Whitestorm when he was a kit and accepted Firestar into the clan despite him being a kittypet. She drowned in the river protecting Firestar. Bluestar is the first clan leader introduced in the series.
