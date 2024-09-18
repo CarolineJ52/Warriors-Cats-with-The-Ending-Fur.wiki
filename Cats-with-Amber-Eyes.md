@@ -1,5 +1,7 @@
 
-![images](https://github.com/user-attachments/assets/c455adfc-7383-4b40-b50b-f7f40b47d058)
+![leopardstar-honor-SE14-740x1118](https://github.com/user-attachments/assets/703d55c2-39ed-4573-8247-29b7b8fb9e8d)
+
+![images](https://github.com/user-attachments/assets/c455adfc-7383-4b40-b50b-f7f40b47d058) 
 
 Acorn Fur- A short-and-thick furred dark chestnut-brown she-cat who served as the second SkyClan Medicine Cat. Acorn Fur died in the third book of Dawn of the  Clans, The First Battle.
 
