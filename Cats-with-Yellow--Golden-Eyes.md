@@ -1,3 +1,6 @@
+![Unknown](https://github.com/user-attachments/assets/870e5932-f8a8-40d4-a05f-545fbb605f44)
+(Mudfur from Warriors Wiki)
+
 Tawnyfur-a golden-brown she-cat. Tawnyfur is a warrior from WindClan. She makes her appearance as Tornear's apprentice and gets her warrior name in Dangerous Path. She isn't mentioned after that. Her mother is Sorrelcharm, though the source for this information might not be canon. It is revealed on Vicky's Facebook she was killed in the battle with BloodClan and went to StarClan.
 
 Mudfur-a long-haired light brown tom with a paler brown belly. Mudfur was the RiverClan medicine cat under the leadership of Crookedstar and Leopardstar. Mudfur is one of the only medicine cats to have a mate, though he was a warrior before he became a medicine cat; medicine cats aren't allowed to have mates. Mudfur has a daughter who happens to be Leopardstar. He was exhiled because he had a disagreement with Leopardstar, but was welcomed back after TigerClan and BloodClan were destroyed. He trained Mothwing, and then died due to an unknown illness. He became a medicine cat because he was fed up with fighting.
