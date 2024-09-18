@@ -1,3 +1,7 @@
+
+![Acorn_Fur star](https://github.com/user-attachments/assets/59666deb-10cd-4eee-be1f-a1128ee56d8e)
+(Acorn Fur from Warriors Wiki)
+
 1. There are a total of 64 warrior cats whose name end in Fur.
 
 2. There are two known warriors cats who end in Fur, sporting specifically orange eyes.
