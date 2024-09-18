@@ -1,3 +1,6 @@
+![Unknown](https://github.com/user-attachments/assets/64ab4e88-a1f3-417d-afab-5ab9912ba3d9)
+(Boulderfur as portrayed on Warrior Wiki)
+
 Slatefur-a sleek gray tom. Slatefur is a ShadowClan warrior under Tigerstar(heart). He is a foster sibling to Violetshine, a main character, and earned his name under Darktail's reign. Slatefur went missing for a while, but returned in River of Fire where he rejoins ShadowClan. He has mentored Frondwhisker and is now mentoring Birchpaw. He is depicted with blue eyes on the Warriors Cats Wiki. 
 
 Spikefur-a hefty dark brown tom with tufty fur on the top of his head. Spikefur is depicted with green eye color, though there is no mention of Vicky or someone from the Warriors team confirming his eye color. Spikefur is a warrior of ShadowClan who served under Blackstar and Rowanclaw's leadership. He became a ghost before assending to StarClan and was father to Birchbark, Lioneye, Slatefur, and Puddleshine. His mate is Pinenose. He died from sickness while running away with Darktail's Kin. 
