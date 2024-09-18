@@ -1,6 +1,6 @@
 
 ![Unknown](https://github.com/user-attachments/assets/6529e4c6-2ccd-4abe-b094-d33bceccf208)
-(Photo is of Oakfur)
+(Photo is of Oakfur from Warrior Wiki)
 
 Shellfur-a tortiseshell tom. Shellfur is a warrior of ThunderClan currently still alive. He fell in love with Fernstripe of WindClan and she joins ThunderClan to be with him. Shellfur's parents are Thornclaw and Blossomfall. Shellfur is a critical and confident warrior of ThunderClan, impatient but loyal. Shellfur has kittypet blood in him through his grandmother, Millie. 
 
