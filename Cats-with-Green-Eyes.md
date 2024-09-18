@@ -1,3 +1,7 @@
+
+![Unknown](https://github.com/user-attachments/assets/6529e4c6-2ccd-4abe-b094-d33bceccf208)
+(Photo is of Oakfur)
+
 Shellfur-a tortiseshell tom. Shellfur is a warrior of ThunderClan currently still alive. He fell in love with Fernstripe of WindClan and she joins ThunderClan to be with him. Shellfur's parents are Thornclaw and Blossomfall. Shellfur is a critical and confident warrior of ThunderClan, impatient but loyal. Shellfur has kittypet blood in him through his grandmother, Millie. 
 
 Weaselfur- a lithe ginger tabby tom with white paws. Weaselfur is a WindClan Warrior under Onestar and Harestar's leaderships. He was described to have blue eyes, but it was a mistake. Weaselfur was suspicous of Breezepelt and the other Dark Forest trainees. It is uncertain where he went, but it's possible he died sometime after The Great Battle.
