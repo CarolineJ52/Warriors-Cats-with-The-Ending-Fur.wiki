@@ -25,3 +25,7 @@
 11. Spotfur and Spotted Fur are almost identical names, although Spotfur has the more unique pelt patterns.
 
 12. Bluefur is the only color specific cat whose name ends in fur. 
+
+13. The cat names separated by a space are all cats from Dawn of the Clans and Riverstar's Home and only two change their name to have no spacing, Sparrow Fur into Sparrowstar and Gorse Fur into Gorsestar. 
+
+14. Both Gorsestar and Sparrowstar are the second leaders of their clans. 
