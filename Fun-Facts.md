@@ -17,3 +17,11 @@
 7. Mousefur is depicted with yellow eyes on the Warrior Wiki, yet she is also listed with blue.
 
 8. There are no known SkyClan Daylight Warriors/ Kittypets at night who have the ending fur.
+
+9. There are two cats whose names end in fur who are from current day ThunderClan and are newer warriors. 
+
+10. There are three Milkfurs. Two of which are from RiverClan.
+
+11. Spotfur and Spotted Fur are almost identical names, although Spotfur has the more unique pelt patterns.
+
+12. Bluefur is the only color specific cat whose name ends in fur. 
