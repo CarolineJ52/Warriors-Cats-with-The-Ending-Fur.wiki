@@ -10,7 +10,7 @@ Green eyed cats:
 
 Blue eyed cats:
 
-Amber eyed cats: https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fur.wiki.git
+Amber eyed cats: https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fur/blob/aaf8317258b553138c73215c08a6e1a30a796c45/Cats%20with%20Amber%20Eyes
 
 Yellow/Golden eyed cats:
 
