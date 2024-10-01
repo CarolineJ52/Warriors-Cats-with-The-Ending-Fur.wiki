@@ -1,5 +1,8 @@
 ## "Brindleface, I can only guess at how much pain you are in. But this kit is starving, and you have milk."
 
+![Unknown](https://github.com/user-attachments/assets/bfa34790-fc88-4f41-97e0-cac024916d04) (Frostfur from manga)
+
+
 Description: A pure white she-cat with dark sky-blue eyes and sleek, soft fur.
 
 Book Appearances: Bluestar's Prophecy, Leopardstar's Honor,Onestar's Confession, The Prophecies Begin Series,  A Thief in ThunderClan, Firestar's Quest, Graystripe's Vow, The New Prophecy until the book Dawn
