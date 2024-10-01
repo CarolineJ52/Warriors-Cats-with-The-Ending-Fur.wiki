@@ -12,7 +12,7 @@ Blue eyed cats:
 
 Amber eyed cats: https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fur/wiki/Cats-with-Amber-Eyes
 
-Yellow/Golden eyed cats:
+Yellow/Golden eyed cats:https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fur/wiki/Cats-with-Yellow--Golden-Eyes
 
 Orange eyed Cats: https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fur/wiki/Cats-with-Orange-Eyes
 
