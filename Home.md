@@ -14,7 +14,7 @@ Amber eyed cats: https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fu
 
 Yellow/Golden eyed cats:
 
-Orange eyed Cats:
+Orange eyed Cats: https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fur/wiki/Cats-with-Orange-Eyes
 
 Undetermined/ mixed eye colors:
 
