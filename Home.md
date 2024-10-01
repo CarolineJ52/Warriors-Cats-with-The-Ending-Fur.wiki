@@ -6,4 +6,16 @@ Welcome to the Warriors-Cats-with-The-Ending-Fur wiki!
 
 Here you can find the collection of current Warriors Cats whose names end in fur. 
 
+Green eyed cats:
+
+Blue eyed cats:
+
+Amber eyed cats:
+
+Yellow/Golden eyed cats:
+
+Orange eyed Cats:
+
+Undetermined/ mixed eye colors:
+
 *Note:* Not every warrior has specific details such as eye color or fur color, and a few are only implied by Vicky, one of the people behind the series, to have certain eye colors or multiple eye colors.
