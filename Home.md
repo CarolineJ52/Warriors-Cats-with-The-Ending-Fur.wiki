@@ -8,7 +8,7 @@ Here you can find the collection of current Warriors Cats whose names end in fur
 
 Green eyed cats: https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fur/wiki/Cats-with-Green-Eyes
 
-Blue eyed cats:
+Blue eyed cats: https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fur/wiki/Warriors-Cats-With-Blue-Eyes
 
 Amber eyed cats: https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fur/wiki/Cats-with-Amber-Eyes
 
