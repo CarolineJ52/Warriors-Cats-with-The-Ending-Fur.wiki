@@ -29,3 +29,5 @@
 13. The cat names separated by a space are all cats from Dawn of the Clans and Riverstar's Home and only two change their name to have no spacing, Sparrow Fur into Sparrowstar and Gorse Fur into Gorsestar. 
 
 14. Both Gorsestar and Sparrowstar are the second leaders of their clans. 
+
+15. Milkfur is the only name used three times on the list, sporting three different Warrior roles: Warrior/Queen, Deputy, and Medicine Cat respectively.
