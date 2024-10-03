@@ -41,3 +41,7 @@ Fun Facts:
 -Slate vouches for his trustworthiness.
 
 -Spotted Fur joined Wind Runner's Camp and left his family.
+
+-To prove himself, Spotted Fur caught prey to help Wind Runner's Camp.
+
+-
