@@ -25,6 +25,8 @@ Sparrow Fur(star)-a sleek tortiseshell she-cat with white paws, white belly, a s
 
 Spotted Fur-a golden-brown tom with a dappled coat. Spotted Fur is an enthustic ancient warrior of WindClan. Spotted Fur is dead, but it is unknown how he died.
 
+https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fur/wiki/Spotted-Fur
+
 Stormfur-a large muscular dark gray tom with a broad head and shoulders, thick sleek fur, with hints of silver on his muzzle. Stormfur, unlike most warriors listed is an ex-Warrior; he lives with the Tribe of Rushing Water, and is a major character throughout the series. Stormfur is a cave-guard, born to Graystripe of ThunderClan and Silverstream of RiverClan. He has kits and is currently still alive.
 
 Timberfur-a big, burly, graying dark brown tom with sleek fur. Timberfur was a RiverClan elder under Crookedstar's leadership. Timberfur's noted to question Tigerstar when RiverClan was united with ShadowClan as one Clan. He also filled in the role of Deputy for Leopardstar breifly despite being an elder at the time. It is presumed he died sometime after Leopardstar's Honor because he no longer shows up in the alliances.
