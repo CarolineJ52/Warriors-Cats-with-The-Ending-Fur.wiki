@@ -10,6 +10,8 @@ Duskfur-a small brown tabby she-cat with a torn ear. Duskfur is a RiverClan warr
 
 Frostfur-a pure snow white she-cat with sleek, soft fur. Frostfur was an elder of ThunderClan who served under Firestar, Bluestar, and Sunstar's leaderships. Frostfur was one of the elders who insisted on staying behind in the old forest when the humans/Twolegs tore it down. Frostfur is mates with Lionheart, and Brightheart is her daughter. She has similar facial features to her great granddaughter, Spotfur. It is unknown how she died, though it can be presumed she didn't survive for long once she and the other elders were on their own.
 
+https://github.com/CarolineJ52/Warriors-Cats-with-The-Ending-Fur/wiki/Frosfur
+
 Mallowfur-a tabby-and-white she-cat. Mallowfur was a ThunderClan elder from ThunderClan. She was a friend to Featherwhisker, the then medicine cat apprentice. She died shortly after. Mallowfur makes her appearance in Yellowfang's Secret where she talks to Featherpaw and the two reunite with Mallowfur being in StarClan.
 
 Milkfur-a gray-and-white tabby she-cat. Milkfur was the medicine cat for RiverClan before Brambleberry. She died three moons prior to the flood that raveged RiverClan camp. She was named after her mother.
