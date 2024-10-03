@@ -31,3 +31,5 @@
 14. Both Gorsestar and Sparrowstar are the second leaders of their clans. 
 
 15. Milkfur is the only name used three times on the list, sporting three different Warrior roles: Warrior/Queen, Deputy, and Medicine Cat respectively.
+
+16. Brackenfur is the oldest cat on this list at nearly 13 years old. Brackenfur is also the oldest current living cat from this list.
